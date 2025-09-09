@@ -1,0 +1,53 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.10.35013.160
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Tests", "Tests", "{B62031FE-91A5-4C00-AFD7-70C7308C0944}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "SinchMessagingAPISdk.IntegrationTests", "Tests\SinchMessagingAPISdk.IntegrationTests\SinchMessagingAPISdk.IntegrationTests.csproj", "{5B44A90C-1A00-4BD4-8DDB-EED1205CA5CC}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "SinchMessagingAPISdk.UnitTests", "Tests\SinchMessagingAPISdk.UnitTests\SinchMessagingAPISdk.UnitTests.csproj", "{2240F1A1-1D21-4271-B688-97BC4E6BAA04}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Application", "Application", "{3C8724B4-D935-4311-97AE-FD73493D57F5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SinchMessagingAPISdk", "Application\SinchMessagingAPISdk\SinchMessagingAPISdk.csproj", "{C5DC86A8-F6D7-4F9D-81C5-69769C659FBC}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ApplicationServer", "Application\ApplicationServer\ApplicationServer.csproj", "{26E380F8-3F80-4074-A3DD-4F48E781F251}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5B44A90C-1A00-4BD4-8DDB-EED1205CA5CC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5B44A90C-1A00-4BD4-8DDB-EED1205CA5CC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5B44A90C-1A00-4BD4-8DDB-EED1205CA5CC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5B44A90C-1A00-4BD4-8DDB-EED1205CA5CC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2240F1A1-1D21-4271-B688-97BC4E6BAA04}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2240F1A1-1D21-4271-B688-97BC4E6BAA04}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2240F1A1-1D21-4271-B688-97BC4E6BAA04}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2240F1A1-1D21-4271-B688-97BC4E6BAA04}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C5DC86A8-F6D7-4F9D-81C5-69769C659FBC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C5DC86A8-F6D7-4F9D-81C5-69769C659FBC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C5DC86A8-F6D7-4F9D-81C5-69769C659FBC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C5DC86A8-F6D7-4F9D-81C5-69769C659FBC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{26E380F8-3F80-4074-A3DD-4F48E781F251}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{26E380F8-3F80-4074-A3DD-4F48E781F251}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{26E380F8-3F80-4074-A3DD-4F48E781F251}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{26E380F8-3F80-4074-A3DD-4F48E781F251}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{5B44A90C-1A00-4BD4-8DDB-EED1205CA5CC} = {B62031FE-91A5-4C00-AFD7-70C7308C0944}
+		{2240F1A1-1D21-4271-B688-97BC4E6BAA04} = {B62031FE-91A5-4C00-AFD7-70C7308C0944}
+		{C5DC86A8-F6D7-4F9D-81C5-69769C659FBC} = {3C8724B4-D935-4311-97AE-FD73493D57F5}
+		{26E380F8-3F80-4074-A3DD-4F48E781F251} = {3C8724B4-D935-4311-97AE-FD73493D57F5}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {475F5995-E5D1-401F-87FD-2F9453F4C7FD}
+	EndGlobalSection
+EndGlobal
